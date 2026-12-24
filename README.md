@@ -241,6 +241,7 @@ ___
 - [ntwrk.today](https://tg-ntwrk.github.io/ntwrk.today) - каталог статей от участников группы Telegram [@ntwrk](https://t.me/ntwrk)
 - [awesome-network-automation](https://github.com/networktocode/awesome-network-automation) - awesome по автоматизации
 - [awesome-networking](https://github.com/facyber/awesome-networking) - awesome по сетям
+- [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) - проверка состояния WireGuard и OpenVPN на RouterOS и тестирование правил файрвола на экспорте конфигурации
 
 ## Firmware
 - [FortiFW](https://fortiweb.ru/en/) - прошивки для оборудования на букву F
